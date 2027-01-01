@@ -1,6 +1,6 @@
 # Protex Migration Life Bolt — The Linux Migration Package
 
-**By AARPOTECH.**
+**By AArpotech1.**
 
 It saved the day. The one package that moves a person to Linux with
 everything they own accounted for — and keeps the machine in shape after
