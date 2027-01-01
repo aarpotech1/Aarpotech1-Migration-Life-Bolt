@@ -1,7 +1,7 @@
 // omnidiag — command-line front end for the OmniDiag Storage library.
 //
 // Written for the AARPOTECH hard-drive applications (Linux Disc Doctor
-// and Protex Migration Life Bolt) so their Python organs can read a
+// and Aarpotech1 Migration Life Bolt) so their Python organs can read a
 // drive's health through the library. The library itself (core/) is its
 // maker's code, spliced in whole and untouched under CODE SPLICING(TM);
 // this front end is the integration piece.
