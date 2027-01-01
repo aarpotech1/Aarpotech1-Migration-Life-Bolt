@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "protex-migration-life-bolt"
-version = "1.0.0"
+version = "1.1.0"
 description = "Protex Migration Life Bolt by AArpotech1 — the Linux Migration Package: data survey, Sub-Zero compression, the Wildfire Diagnostic Center, defrag and dedup, the sector scanner, the partition maker, RAM Defrag, the CPU Throttle, the Cookie Cutter, and an independent updater."
 readme = "README.md"
 requires-python = ">=3.10"

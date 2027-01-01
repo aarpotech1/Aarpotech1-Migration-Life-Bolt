@@ -28,3 +28,9 @@ THE GROUND IT STANDS ON (thanked by name)
 
 Everything in this package is for AI and human learning only. It is
 not to harm either one. We're here to help the future.
+
+OmniDiag Storage — the drive-health library spliced into this package
+under vendor/omnidiag-storage/ (CODE SPLICING(TM)): Copyright (c) 2027
+arpotech1, PolyForm Noncommercial License 1.0.0, included whole and
+unmodified with its maker's credit intact. It keeps its own version,
+separate from this package's.

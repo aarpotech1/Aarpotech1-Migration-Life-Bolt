@@ -9,6 +9,7 @@ One command for the whole migration lineup:
   protex ram      — RAM Defrag (analyze; --apply compacts, root)
   protex cpu      — CPU Throttle (status; --apply caps, root)
   protex clean    — the Cookie Cutter: junk to the Recycle Bin
+  protex health   — drive health (OmniDiag Storage): vital signs + self-test
   protex update   — the independent updater (checks the feed; --apply rebuilds)
   protex selftest — prove the whole lineup answers
 """
@@ -116,6 +117,22 @@ def main(argv: list[str] | None = None) -> int:
             print(json.dumps(updater.apply_update(args.feed), indent=2))
         else:
             print(json.dumps(updater.check(args.feed), indent=2))
+        return 0
+
+    if cmd == "health":
+        from . import health as hh
+        ap = argparse.ArgumentParser(prog="protex health")
+        ap.add_argument("device")
+        ap.add_argument("--selftest", choices=("short", "extended"))
+        args = ap.parse_args(rest)
+        try:
+            if args.selftest:
+                print(hh.start_selftest(args.device, args.selftest))
+            else:
+                print(hh.report(args.device))
+        except hh.HealthError as exc:
+            print(f"health: {exc}", file=sys.stderr)
+            return 1
         return 0
 
     if cmd == "selftest":

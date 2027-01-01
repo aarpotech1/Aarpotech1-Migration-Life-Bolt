@@ -1,0 +1,8 @@
+OmniDiag Storage — spliced component (CODE SPLICING(TM))
+
+The core/ library in this folder is the OmniDiag Storage library,
+Copyright (c) 2027 arpotech1, licensed under the PolyForm
+Noncommercial License 1.0.0 (see the notice in core/storage.h).
+It is included whole and unmodified, with its maker's credit intact,
+per the AARPOTECH acknowledgment law. The omnidiag.c front end and
+build.sh are the integration pieces written for this application.

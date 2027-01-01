@@ -23,6 +23,10 @@ they land.
 - **The sector scanner** — sector-by-sector inspection in the SpinRite
   tradition, with the visual sector map: see the hard drive, see the
   sectors.
+- **Drive health** (`protex health`) — the OmniDiag Storage library
+  spliced in (its own version, under `vendor/omnidiag-storage/`): a
+  drive's vital signs — temperature, power-on hours, errors, wear and
+  a healthy verdict — with short and extended self-tests at your word.
 - **The partition maker** — make your own size for the partition:
   the plan prints first, a real run needs root and refuses any mounted
   disk.
