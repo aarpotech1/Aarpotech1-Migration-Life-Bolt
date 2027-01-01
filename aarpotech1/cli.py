@@ -1,17 +1,17 @@
-"""Protex Migration Life Bolt — the front door.
+"""Aarpotech1 Migration Life Bolt — the front door.
 
 One command for the whole migration lineup:
-  protex survey   — know where your data is (read-only map + manifest)
-  protex pack     — Sub-Zero: verified compression and snapshots
-  protex diagnose — the Diagnostic Center (Wildfire)
-  protex defrag   — disc defrag and dedup
-  protex sectors  — the sector scanner and its visual map
-  protex ram      — RAM Defrag (analyze; --apply compacts, root)
-  protex cpu      — CPU Throttle (status; --apply caps, root)
-  protex clean    — the Cookie Cutter: junk to the Recycle Bin
-  protex health   — drive health (OmniDiag Storage): vital signs + self-test
-  protex update   — the independent updater (checks the feed; --apply rebuilds)
-  protex selftest — prove the whole lineup answers
+  aarpotech1 survey   — know where your data is (read-only map + manifest)
+  aarpotech1 pack     — Sub-Zero: verified compression and snapshots
+  aarpotech1 diagnose — the Diagnostic Center (Wildfire)
+  aarpotech1 defrag   — disc defrag and dedup
+  aarpotech1 sectors  — the sector scanner and its visual map
+  aarpotech1 ram      — RAM Defrag (analyze; --apply compacts, root)
+  aarpotech1 cpu      — CPU Throttle (status; --apply caps, root)
+  aarpotech1 clean    — the Cookie Cutter: junk to the Recycle Bin
+  aarpotech1 health   — drive health (OmniDiag Storage): vital signs + self-test
+  aarpotech1 update   — the independent updater (checks the feed; --apply rebuilds)
+  aarpotech1 selftest — prove the whole lineup answers
 """
 from __future__ import annotations
 
@@ -31,13 +31,13 @@ def main(argv: list[str] | None = None) -> int:
     argv = list(sys.argv[1:] if argv is None else argv)
     if not argv or argv[0] in ("-h", "--help", "help"):
         print(__doc__)
-        print(f"Protex Migration Life Bolt {__version__} by AARPOTECH")
+        print(f"Aarpotech1 Migration Life Bolt {__version__} by AARPOTECH")
         return 0
     cmd, rest = argv[0], argv[1:]
 
     if cmd == "survey":
         from .survey import human_report, write_survey
-        ap = argparse.ArgumentParser(prog="protex survey")
+        ap = argparse.ArgumentParser(prog="aarpotech1 survey")
         ap.add_argument("--root", default=str(__import__("pathlib").Path.home()))
         ap.add_argument("--out", default="migration-manifest.json")
         args = ap.parse_args(rest)
@@ -109,7 +109,7 @@ def main(argv: list[str] | None = None) -> int:
 
     if cmd == "update":
         from . import updater
-        ap = argparse.ArgumentParser(prog="protex update")
+        ap = argparse.ArgumentParser(prog="aarpotech1 update")
         ap.add_argument("--feed", required=True, help="update feed JSON (file path or URL)")
         ap.add_argument("--apply", action="store_true")
         args = ap.parse_args(rest)
@@ -121,7 +121,7 @@ def main(argv: list[str] | None = None) -> int:
 
     if cmd == "health":
         from . import health as hh
-        ap = argparse.ArgumentParser(prog="protex health")
+        ap = argparse.ArgumentParser(prog="aarpotech1 health")
         ap.add_argument("device")
         ap.add_argument("--selftest", choices=("short", "extended"))
         args = ap.parse_args(rest)
@@ -153,7 +153,7 @@ def main(argv: list[str] | None = None) -> int:
         failed = [name for name, ok in checks if not ok]
         for name, ok in checks:
             print(("PASS " if ok else "FAIL ") + name)
-        print("PROTEX SELFTEST:", "PASS" if not failed else f"FAIL {failed}")
+        print("AARPOTECH1 SELFTEST:", "PASS" if not failed else f"FAIL {failed}")
         return 0 if not failed else 1
 
     print(f"unknown command: {cmd}\n", file=sys.stderr)

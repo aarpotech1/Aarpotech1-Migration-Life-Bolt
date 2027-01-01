@@ -1,11 +1,11 @@
-"""Front-door tests for the Protex organs built for this package."""
+"""Front-door tests for the Aarpotech1 organs built for this package."""
 import hashlib
 import json
 import tempfile
 import unittest
 from pathlib import Path
 
-from protex import cookie, cpu, ram, survey, updater
+from aarpotech1 import cookie, cpu, ram, survey, updater
 
 
 class SurveyTest(unittest.TestCase):

@@ -1,4 +1,4 @@
-# Protex Migration Life Bolt — The Linux Migration Package
+# Aarpotech1 Migration Life Bolt — The Linux Migration Package
 
 **By AArpotech1.**
 
@@ -23,7 +23,7 @@ they land.
 - **The sector scanner** — sector-by-sector inspection in the SpinRite
   tradition, with the visual sector map: see the hard drive, see the
   sectors.
-- **Drive health** (`protex health`) — the OmniDiag Storage library
+- **Drive health** (`aarpotech1 health`) — the OmniDiag Storage library
   spliced in (its own version, under `vendor/omnidiag-storage/`): a
   drive's vital signs — temperature, power-on hours, errors, wear and
   a healthy verdict — with short and extended self-tests at your word.
@@ -50,16 +50,16 @@ adjustable sizes.
 ## Commands
 
 ```
-protex survey [--root DIR] [--out migration-manifest.json]
-protex pack ...        # Sub-Zero compression and snapshots
-protex diagnose ...    # the Diagnostic Center (Wildfire)
-protex defrag ...      # defrag and dedup
-protex sectors ...     # the sector scanner and map
-protex ram [--drop-caches] [--apply]
-protex cpu [--cap MHZ] [--governor NAME] [--apply]
-protex clean [--apply]
-protex update --feed FEED.json [--apply]
-protex selftest
+aarpotech1 survey [--root DIR] [--out migration-manifest.json]
+aarpotech1 pack ...        # Sub-Zero compression and snapshots
+aarpotech1 diagnose ...    # the Diagnostic Center (Wildfire)
+aarpotech1 defrag ...      # defrag and dedup
+aarpotech1 sectors ...     # the sector scanner and map
+aarpotech1 ram [--drop-caches] [--apply]
+aarpotech1 cpu [--cap MHZ] [--governor NAME] [--apply]
+aarpotech1 clean [--apply]
+aarpotech1 update --feed FEED.json [--apply]
+aarpotech1 selftest
 ```
 
 Install, update and rebuild — the house technique: every package is

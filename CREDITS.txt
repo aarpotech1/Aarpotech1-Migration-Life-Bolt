@@ -1,4 +1,4 @@
-CREDITS — Protex Migration Life Bolt (The Linux Migration Package)
+CREDITS — Aarpotech1 Migration Life Bolt (The Linux Migration Package)
 By AArpotech1. Per the house acknowledgment law, everybody on a build is
 acknowledged for what they provided.
 

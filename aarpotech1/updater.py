@@ -49,7 +49,7 @@ def apply_update(feed: str, workdir: str = "/tmp") -> dict:
     if not status["update_available"]:
         return {"applied": False, "reason": f"already at {status['current']}"}
     data = status["feed"]
-    package = Path(workdir) / f"protex-{data['version']}.zip"
+    package = Path(workdir) / f"aarpotech1-{data['version']}.zip"
     download_and_verify(data["package_url"], data["sha256"], package)
     proc = subprocess.run([sys.executable, "-m", "pip", "install", "--force-reinstall",
                            str(package)], capture_output=True, text=True)

@@ -1,7 +1,7 @@
 import unittest
 from unittest import mock
 
-from protex import health
+from aarpotech1 import health
 
 FIXTURE = {
     "device": "/dev/sdz", "model": "TestDrive 100G", "serial": "TD-1",

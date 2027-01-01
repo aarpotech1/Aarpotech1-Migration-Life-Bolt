@@ -73,7 +73,7 @@ def survey(root: str | Path) -> dict:
     total_files = sum(v["files"] for v in by_category.values())
     total_bytes = sum(v["bytes"] for v in by_category.values())
     return {
-        "tool": "Protex Migration Life Bolt — data survey",
+        "tool": "Aarpotech1 Migration Life Bolt — data survey",
         "root": str(root),
         "taken_at": time.strftime("%Y-%m-%d %H:%M:%S"),
         "total_files": total_files,
@@ -88,7 +88,7 @@ def human_report(manifest: dict) -> str:
     def mb(n: int) -> str:
         return f"{n / 1_000_000:.1f} MB" if n < 1_000_000_000 else f"{n / 1_000_000_000:.2f} GB"
     lines = [
-        "WHERE YOUR DATA IS — Protex Migration Life Bolt",
+        "WHERE YOUR DATA IS — Aarpotech1 Migration Life Bolt",
         f"Root surveyed: {manifest['root']}  ({manifest['taken_at']})",
         f"Total: {manifest['total_files']} files, {mb(manifest['total_bytes'])}",
         "",

@@ -82,11 +82,11 @@ def cut(items: list[dict], home: Path = HOME) -> list[dict]:
         if not src.exists():
             continue
         stamp = time.strftime("%Y%m%d%H%M%S")
-        dest = files_dir / f"{src.name}.protex-{stamp}"
+        dest = files_dir / f"{src.name}.aarpotech1-{stamp}"
         n = 1
         while dest.exists():
             n += 1
-            dest = files_dir / f"{src.name}.protex-{stamp}-{n}"
+            dest = files_dir / f"{src.name}.aarpotech1-{stamp}-{n}"
         shutil.move(str(src), str(dest))
         info = (f"[Trash Info]\nPath={src}\n"
                 f"DeletionDate={time.strftime('%Y-%m-%dT%H:%M:%S')}\n")

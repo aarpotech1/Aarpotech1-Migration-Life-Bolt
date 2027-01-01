@@ -1,4 +1,4 @@
-"""Protex Migration Life Bolt by AARPOTECH.
+"""Aarpotech1 Migration Life Bolt by AARPOTECH.
 
 One Linux migration package: compression (Sub-Zero), the diagnostic
 center (Wildfire), defrag and dedup, the sector scanner, the partition
