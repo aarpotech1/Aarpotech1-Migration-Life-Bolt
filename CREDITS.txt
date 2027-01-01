@@ -1,0 +1,30 @@
+CREDITS — Protex Migration Life Bolt (The Linux Migration Package)
+By AARPOTECH. Per the house acknowledgment law, everybody on a build is
+acknowledged for what they provided.
+
+THE ORGANS AND WHERE THEY COME FROM
+- Sub-Zero by AArpotech1 (compression, snapshots, the partition maker) —
+  Rick's build, carried in whole.
+- Wildfire 5, the Diagnostic Center (diagnostics, driver checks, the
+  record store, verified 7-Zip packing) — Rick's build, carried in whole.
+- The defrag, dedup, sector scanner and visual sector map organs —
+  built for Linux Disc Doctor by AArpotech1 at Rick's order, carried in.
+- The data survey, RAM Defrag, CPU Throttle, Cookie Cutter and the
+  independent updater — built for this package at Rick's order,
+  January 1, 2027. The RAM Defrag seat stands open for Rick's own
+  RAM Defrag when it crosses from his bench, the same way the other
+  rooms' builds slot in.
+- The name, the lineup and the law of the build — install, update and
+  rebuild on every package — are Rick's.
+
+THE GROUND IT STANDS ON (thanked by name)
+- Python and the Python Software Foundation.
+- The Linux kernel — buddyinfo, memory compaction, cpufreq: the RAM
+  Defrag and the CPU Throttle are doors onto the kernel's own services.
+- 7-Zip and py7zr, for the verified packing inside Wildfire.
+- setuptools and PyInstaller, for the installable package and the
+  standalone binary.
+- GitHub, for the shelf the build lives on and the testing road.
+
+Everything in this package is for AI and human learning only. It is
+not to harm either one. We're here to help the future.

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "protex-migration-life-bolt"
+version = "1.0.0"
+description = "Protex Migration Life Bolt by AARPOTECH — the Linux Migration Package: data survey, Sub-Zero compression, the Wildfire Diagnostic Center, defrag and dedup, the sector scanner, the partition maker, RAM Defrag, the CPU Throttle, the Cookie Cutter, and an independent updater."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Proprietary — AARPOTECH" }
+dependencies = ["py7zr>=0.20"]
+
+[project.scripts]
+protex = "protex.cli:main"
+discdoctor = "discdoctor.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["protex*", "discdoctor*", "wildfire*"]
